@@ -37,20 +37,20 @@ indicating a weak positive relationship.
 
 ### Average Grade by Study Time
 
-![Average Grades](average_grades.png)
+![Average Grades](average_grades%20%281%29.png)
 
 Students studying 5–10 hours achieved the highest
 average final grade.
 
 ### Distribution of Final Grades
 
-![Grade Distribution](grade_distribution.png)
+![Grade Distribution](grade_distribution%20%281%29.png)
 
 Grades varied considerably across the dataset.
 
 ### Grade Distribution by Study Time
 
-![Study Time Boxplot](study_time_boxplot.png)
+![Study Time Boxplot](study_time_boxplot%20%281%29.png)
 
 The distributions overlap considerably, suggesting
 that study time alone does not explain academic performance.
